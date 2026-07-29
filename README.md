@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0013-roman-to-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
 | [0290-word-pattern](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0290-word-pattern) |
 ## Trie
 |  |
@@ -46,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
