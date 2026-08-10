@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0350-intersection-of-two-arrays-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [3731-find-missing-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0179-largest-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0290-word-pattern](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0290-word-pattern) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
+| [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0917-reverse-only-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0917-reverse-only-letters) |
 ## Trie
 |  |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0917-reverse-only-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0917-reverse-only-letters) |
 ## Dynamic Programming
 |  |
