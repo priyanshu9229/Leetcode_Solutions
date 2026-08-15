@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0027-remove-element) |
+| [0066-plus-one](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0118-pascals-triangle) |
 | [0179-largest-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0007-reverse-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
