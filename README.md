@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0035-search-insert-position) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
 ## Sorting
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
