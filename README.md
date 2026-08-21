@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0917-reverse-only-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0917-reverse-only-letters) |
+| [3110-score-of-a-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3110-score-of-a-string) |
 ## Trie
 |  |
 | ------- |
