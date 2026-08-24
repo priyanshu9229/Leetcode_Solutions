@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0067-add-binary](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0070-climbing-stairs) |
+| [0342-power-of-four](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -139,4 +141,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0067-add-binary) |
+| [0342-power-of-four](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
