@@ -4,7 +4,7 @@ class Solution {
         while(n > 0) {
             int rem = n % 10;
             sum += rem;
-            n /= 10;
+            n = n/10;
         }
         return sum;
     }
