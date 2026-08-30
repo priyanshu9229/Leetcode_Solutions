@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0342-power-of-four) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1920-build-array-from-permutation) |
 | [3925-concatenate-array-with-reverse](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3925-concatenate-array-with-reverse) |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
