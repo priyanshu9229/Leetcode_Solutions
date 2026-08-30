@@ -8,7 +8,7 @@ class Solution {
                 sum += rem;
                 num /= 10;
             }
-            num += sum;
+            num = sum;
         }
         return num;
         
