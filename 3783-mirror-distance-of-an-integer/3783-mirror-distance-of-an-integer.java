@@ -7,9 +7,8 @@ class Solution {
             sum += String.valueOf(rem);
             n = n / 10;
         }
-        int num2 = Integer.parseInt(sum);
-        int ans = Math.abs(temp - num2);
-        return ans;
+        return Math.abs(temp - Integer.parseInt(sum));
+    
          
 
         
