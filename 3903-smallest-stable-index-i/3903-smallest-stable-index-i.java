@@ -10,3 +10,6 @@ class Solution {
 
     }
 }
+
+
+// Solve by using methods, till now i have no idea of prefix sum conncept , so time complexity is more 
