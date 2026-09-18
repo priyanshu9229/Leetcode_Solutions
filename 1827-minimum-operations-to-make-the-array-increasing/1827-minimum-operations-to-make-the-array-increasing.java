@@ -7,7 +7,6 @@ class Solution {
                 nums[i+1] += nums[i] - nums[i+1] + 1;
             }
         }
-        return count;
-        
+        return count; 
     }
 }
