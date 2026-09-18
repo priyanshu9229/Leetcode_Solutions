@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1512-number-of-good-pairs) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0011-container-with-most-water](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1903-largest-odd-number-in-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Sorting
 |  |
