@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3285-find-indices-of-stable-mountains](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3285-find-indices-of-stable-mountains) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3467-transform-array-by-parity](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1903-largest-odd-number-in-string) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 ## Sorting
 |  |
 | ------- |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0048-rotate-image](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 ## String Matching
 |  |
 | ------- |
