@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1833-maximum-ice-cream-bars](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1848-minimum-distance-to-the-target-element) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1920-build-array-from-permutation](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1920-build-array-from-permutation) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Greedy
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0258-add-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [1688-count-of-matches-in-tournament](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1920-build-array-from-permutation](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
@@ -365,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3903-smallest-stable-index-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3903-smallest-stable-index-i) |
 ## Euclidean Algorithm
