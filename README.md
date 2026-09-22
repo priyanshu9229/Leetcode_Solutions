@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1688-count-of-matches-in-tournament](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1903-largest-odd-number-in-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1903-largest-odd-number-in-string) |
+| [1952-three-divisors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2427-number-of-common-factors) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Geometry
@@ -401,4 +404,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0202-happy-number) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
