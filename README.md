@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1389-create-target-array-in-the-given-order](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0067-add-binary](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
+| [1389-create-target-array-in-the-given-order](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1688-count-of-matches-in-tournament](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1920-build-array-from-permutation](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1920-build-array-from-permutation) |
