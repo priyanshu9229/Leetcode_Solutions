@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2185-counting-words-with-a-given-prefix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2239-find-closest-number-to-zero](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2239-find-closest-number-to-zero) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1512-number-of-good-pairs) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0917-reverse-only-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0917-reverse-only-letters) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2000-reverse-prefix-of-word](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3794-reverse-string-prefix) |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1952-three-divisors) |
+| [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2427-number-of-common-factors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Geometry
