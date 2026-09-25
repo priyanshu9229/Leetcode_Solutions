@@ -17,3 +17,30 @@ class Solution {
         return count; 
     } 
 }
+
+
+/*optimized
+
+class Solution { 
+    public int countMatches(List<List<String>> items, String ruleKey, String ruleValue) { 
+        int count = 0; 
+        
+        // 1. Identify the column index ONCE up front
+        int index = 0; 
+        if (ruleKey.equals("color")) {
+            index = 1;
+        } else if (ruleKey.equals("name")) {
+            index = 2;
+        }
+        
+        // 2. The loop runs faster because it only checks the value
+        for (List<String> item : items) { 
+            if (item.get(index).equals(ruleValue)) { 
+                count++; 
+            } 
+        } 
+        
+        return count; 
+    } 
+}
+*/
