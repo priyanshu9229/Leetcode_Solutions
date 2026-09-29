@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2235-add-two-integers) |
+| [2396-strictly-palindromic-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2469-convert-the-temperature) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2000-reverse-prefix-of-word](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
+| [2396-strictly-palindromic-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
 | [2465-number-of-distinct-averages](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [2396-strictly-palindromic-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
 ## Minimax
 |  |
 | ------- |
