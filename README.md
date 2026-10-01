@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0509-fibonacci-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0728-self-dividing-numbers) |
+| [1025-divisor-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1025-divisor-game) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0070-climbing-stairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1025-divisor-game) |
 ## Recursion
 |  |
 | ------- |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
 ## Minimax
 |  |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1025-divisor-game) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Nim Game
 |  |
@@ -420,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1025-divisor-game) |
 ## Number Theory
 |  |
 | ------- |
