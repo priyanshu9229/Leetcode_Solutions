@@ -1,0 +1,28 @@
+class Solution {
+    public int[] findIntersectionValues(int[] nums1, int[] nums2) {
+        int count1 = 0;
+        int count2 = 0;
+        
+        // Count how many elements in nums1 exist in nums2
+        for (int i = 0; i < nums1.length; i++) {
+            for (int j = 0; j < nums2.length; j++) {
+                if (nums1[i] == nums2[j]) {
+                    count1++;
+                    break; // Stop searching once we know nums1[i] exists in nums2
+                }
+            }
+        }
+        
+        // Count how many elements in nums2 exist in nums1
+        for (int i = 0; i < nums2.length; i++) {
+            for (int j = 0; j < nums1.length; j++) {
+                if (nums2[i] == nums1[j]) {
+                    count2++;
+                    break; // Stop searching once we know nums2[i] exists in nums1
+                }
+            }
+        }
+        
+        return new int[]{count1, count2};
+    }
+}
