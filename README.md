@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3701-compute-alternating-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [3833-count-dominant-indices](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3833-count-dominant-indices) |
 | [3875-construct-uniform-parity-array-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3903-smallest-stable-index-i) |
@@ -524,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2778-sum-of-squares-of-special-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3745-maximize-expression-of-three-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [3833-count-dominant-indices](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3833-count-dominant-indices) |
 ## Geometry
 |  |
 | ------- |
