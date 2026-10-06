@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3683-earliest-time-to-finish-one-task](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3701-compute-alternating-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3903-smallest-stable-index-i) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2600-k-items-with-the-maximum-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
+| [3745-maximize-expression-of-three-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Sorting
 |  |
 | ------- |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3467-transform-array-by-parity](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Counting Sort
 |  |
 | ------- |
@@ -518,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2427-number-of-common-factors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3745-maximize-expression-of-three-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Geometry
 |  |
 | ------- |
