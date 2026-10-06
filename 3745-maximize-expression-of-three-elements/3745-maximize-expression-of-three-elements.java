@@ -1,7 +1,7 @@
 class Solution {
     public int maximizeExpressionOfThree(int[] nums) {
-      
+        int n = nums.length;
         Arrays.sort(nums);
-        return (nums[nums.length-1] + nums[nums.length-2]) - nums[0];
+        return (nums[n-1] + nums[n-2]) - nums[0];
     }
 }
