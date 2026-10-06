@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1979-find-greatest-common-divisor-of-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2057-smallest-index-with-equal-value](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2057-smallest-index-with-equal-value) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1833-maximum-ice-cream-bars](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1903-largest-odd-number-in-string) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1833-maximum-ice-cream-bars](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1684-count-the-number-of-consistent-strings](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1833-maximum-ice-cream-bars](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2206-divide-array-into-equal-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
