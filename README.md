@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1480-running-sum-of-1d-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1528-shuffle-string) |
+| [1535-find-the-winner-of-an-array-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0258-add-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [1389-create-target-array-in-the-given-order](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1389-create-target-array-in-the-given-order) |
+| [1535-find-the-winner-of-an-array-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1920-build-array-from-permutation](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1920-build-array-from-permutation) |
