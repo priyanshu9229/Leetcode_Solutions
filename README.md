@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2206-divide-array-into-equal-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2239-find-closest-number-to-zero](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2239-find-closest-number-to-zero) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2465-number-of-distinct-averages) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1832-check-if-the-sentence-is-pangram](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2206-divide-array-into-equal-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2465-number-of-distinct-averages) |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1833-maximum-ice-cream-bars](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2566-maximum-difference-by-remapping-a-digit](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2566-maximum-difference-by-remapping-a-digit) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -321,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1833-maximum-ice-cream-bars](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -412,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2739-total-distance-traveled](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2739-total-distance-traveled) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2960-count-tested-devices-after-test-operations) |
 | [2974-minimum-number-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2974-minimum-number-game) |
@@ -524,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2974-minimum-number-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Enumeration
