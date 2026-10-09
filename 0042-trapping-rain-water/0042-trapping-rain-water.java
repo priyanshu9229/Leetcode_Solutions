@@ -5,7 +5,7 @@ class Solution {
         int rightMax[] = getRightMaxArray(height,n);
 
         int sum = 0;
-        for(int i = 1; i < n-1; i++) {
+        for(int i = 0; i < n; i++) {
             int h = Math.min(leftMax[i], rightMax[i]) - height[i];
             sum += h;
         }
