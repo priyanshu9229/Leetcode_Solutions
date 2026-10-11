@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2367-number-of-arithmetic-triplets](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2465-number-of-distinct-averages) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2600-k-items-with-the-maximum-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2651-calculate-delayed-arrival-time](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2652-sum-multiples) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2739-total-distance-traveled](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2739-total-distance-traveled) |
 | [2769-find-the-maximum-achievable-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2769-find-the-maximum-achievable-number) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2806-account-balance-after-rounded-purchase) |
