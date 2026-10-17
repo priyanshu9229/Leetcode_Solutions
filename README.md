@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3467-transform-array-by-parity](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3668-restore-finishing-order](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3668-restore-finishing-order) |
 | [3683-earliest-time-to-finish-one-task](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3701-compute-alternating-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3701-compute-alternating-sum) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3162-find-the-number-of-good-pairs-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3668-restore-finishing-order](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
 | [3945-digit-frequency-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3945-digit-frequency-score) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3536-maximum-product-of-two-digits) |
+| [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3745-maximize-expression-of-three-elements) |
