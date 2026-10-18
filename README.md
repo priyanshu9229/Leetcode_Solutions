@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0498-diagonal-traverse](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0498-diagonal-traverse) |
+| [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0645-set-mismatch) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0645-set-mismatch](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0771-jewels-and-stones) |
 | [1331-rank-transform-of-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1331-rank-transform-of-an-array) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
+| [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0728-self-dividing-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
@@ -579,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Prefix Sum
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1732-find-the-highest-altitude) |
@@ -658,4 +662,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
