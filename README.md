@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1706-where-will-the-ball-fall](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1732-find-the-highest-altitude](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1773-count-items-matching-a-rule](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1773-count-items-matching-a-rule) |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1518-water-bottles](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1518-water-bottles) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [1706-where-will-the-ball-fall](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1920-build-array-from-permutation](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -524,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1329-sort-the-matrix-diagonally](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1329-sort-the-matrix-diagonally) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
+| [1706-where-will-the-ball-fall](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1706-where-will-the-ball-fall) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
