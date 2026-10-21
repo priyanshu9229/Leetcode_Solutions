@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0918-maximum-sum-circular-subarray](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0976-largest-perimeter-triangle](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0985-sum-of-even-numbers-after-queries) |
+| [0997-find-the-town-judge](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0997-find-the-town-judge) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1329-sort-the-matrix-diagonally](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1329-sort-the-matrix-diagonally) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0645-set-mismatch](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0771-jewels-and-stones) |
+| [0997-find-the-town-judge](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0997-find-the-town-judge) |
 | [1331-rank-transform-of-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1512-number-of-good-pairs) |
@@ -696,4 +698,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
