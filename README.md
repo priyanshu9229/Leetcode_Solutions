@@ -313,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3498-reverse-degree-of-a-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3794-reverse-string-prefix) |
+| [3863-minimum-operations-to-sort-a-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3894-traffic-signal-color](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Trie
