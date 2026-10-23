@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
+| [2551-put-marbles-in-bags](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2678-number-of-senior-citizens](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2678-number-of-senior-citizens) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [2551-put-marbles-in-bags](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2566-maximum-difference-by-remapping-a-digit](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2566-maximum-difference-by-remapping-a-digit) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -404,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2418-sort-the-people](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
+| [2551-put-marbles-in-bags](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2974-minimum-number-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2974-minimum-number-game) |
@@ -639,6 +642,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2551-put-marbles-in-bags](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2974-minimum-number-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2974-minimum-number-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Enumeration
