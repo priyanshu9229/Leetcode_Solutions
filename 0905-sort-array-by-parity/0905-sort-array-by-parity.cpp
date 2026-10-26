@@ -16,25 +16,26 @@
 
 //Approach-1 (Using simple iteration)
 //T.C : O(n)
-// class Solution {
-// public:
-//     vector<int> sortArrayByParity(vector<int>& nums) {
-//         int j = 0;
+class Solution {
+public:
+    vector<int> sortArrayByParity(vector<int>& nums) {
+        int j = 0;
         
-//         for(int i = 0; i<nums.size(); i++) {
+        for(int i = 0; i<nums.size(); i++) {
             
-//             if(nums[i]%2 == 0) {//even
-//                 swap(nums[i], nums[j]);
-//                 j++;
-//             }
-//         }
+            if(nums[i]%2 == 0) {//even
+                swap(nums[i], nums[j]);
+                j++;
+            }
+        }
         
-//         return nums;
-//     }
-// };
+        return nums;
+    }
+};
 
 
 //Approach-2 (Writing your own custom comparator for sorting)
+/*
 class Solution {
 public:
     
@@ -48,3 +49,4 @@ public:
         return nums;
     }
 };
+*/
