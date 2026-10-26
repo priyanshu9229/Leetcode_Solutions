@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0766-toeplitz-matrix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0766-toeplitz-matrix) |
 | [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0835-image-overlap](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0835-image-overlap) |
+| [0896-monotonic-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0976-largest-perimeter-triangle](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
