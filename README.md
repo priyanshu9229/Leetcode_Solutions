@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0219-contains-duplicate-ii) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0268-missing-number) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0016-3sum-closest](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0268-missing-number) |
@@ -443,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -739,6 +743,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
@@ -753,4 +758,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
