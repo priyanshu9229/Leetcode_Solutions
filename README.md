@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1512-number-of-good-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1528-shuffle-string) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1535-find-the-winner-of-an-array-game) |
@@ -544,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0498-diagonal-traverse](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0498-diagonal-traverse) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1389-create-target-array-in-the-given-order](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1389-create-target-array-in-the-given-order) |
+| [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1518-water-bottles](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1518-water-bottles) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
@@ -624,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1025-divisor-game) |
+| [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2396-strictly-palindromic-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
 ## Minimax
 |  |
