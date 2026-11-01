@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0350-intersection-of-two-arrays-ii](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0498-diagonal-traverse](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0498-diagonal-traverse) |
 | [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0561-array-partition](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0561-array-partition) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0326-power-of-three](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
