@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0766-toeplitz-matrix](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0766-toeplitz-matrix) |
 | [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0835-image-overlap](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0835-image-overlap) |
+| [0848-shifting-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0848-shifting-letters) |
 | [0896-monotonic-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0709-to-lower-case](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0771-jewels-and-stones) |
 | [0821-shortest-distance-to-a-character](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0821-shortest-distance-to-a-character) |
+| [0848-shifting-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0848-shifting-letters) |
 | [0917-reverse-only-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0917-reverse-only-letters) |
 | [1108-defanging-an-ip-address](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
@@ -697,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0238-product-of-array-except-self](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0848-shifting-letters) |
 | [1480-running-sum-of-1d-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1732-find-the-highest-altitude](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1732-find-the-highest-altitude) |
