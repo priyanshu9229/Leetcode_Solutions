@@ -2,7 +2,7 @@ class Solution {
 public:
     int minDeletion(string s, int k) {
         int n=s.size();
-        int ans;
+        int ans = 0;
         unordered_map<char,int> freq;
         for(char ch:s){
             freq[ch]++;
