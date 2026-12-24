@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0263-ugly-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
@@ -675,6 +676,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1025-divisor-game) |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2396-strictly-palindromic-number](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
