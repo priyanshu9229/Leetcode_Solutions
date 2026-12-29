@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3074-apple-redistribution-into-boxes) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3131-find-the-integer-added-to-array-i) |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -660,6 +661,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1706-where-will-the-ball-fall](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/1706-where-will-the-ball-fall) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 ## String Matching
 |  |
