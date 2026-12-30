@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2057-smallest-index-with-equal-value) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2007-find-original-array-from-doubled-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2007-find-original-array-from-doubled-array) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2000-reverse-prefix-of-word](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2129-capitalize-the-title](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2129-capitalize-the-title) |
@@ -523,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2404-most-frequent-even-element](https://github.com/priyanshu9229/Leetcode_Solutions/tree/master/2404-most-frequent-even-element) |
