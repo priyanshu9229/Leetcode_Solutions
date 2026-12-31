@@ -15,3 +15,5 @@ public:
         return 0;
     }
 };
+
+//solve it by myself uing hashmap..
